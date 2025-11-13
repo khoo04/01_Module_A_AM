@@ -1,0 +1,69 @@
+{
+  "year": 2025,
+  "rows": [
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "flag": "assets/images/flags/ID.png",
+      "gdp_usd_bn": 1180,
+      "growth_pct": 5.0,
+      "trade_balance_usd_bn": -12
+    },
+    {
+      "country": "Lao PDR",
+      "code": "LA",
+      "flag": "assets/images/flags/LA.png",
+      "gdp_usd_bn": 14,
+      "growth_pct": 4.1,
+      "trade_balance_usd_bn": -1
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "flag": "assets/images/flags/MY.png",
+      "gdp_usd_bn": 450,
+      "growth_pct": 4.3,
+      "trade_balance_usd_bn": 15
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "flag": "assets/images/flags/MM.png",
+      "gdp_usd_bn": 65,
+      "growth_pct": 1.9,
+      "trade_balance_usd_bn": -3
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "flag": "assets/images/flags/PH.png",
+      "gdp_usd_bn": 460,
+      "growth_pct": 5.7,
+      "trade_balance_usd_bn": -20
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "flag": "assets/images/flags/SG.png",
+      "gdp_usd_bn": 630,
+      "growth_pct": 3.1,
+      "trade_balance_usd_bn": 95
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "flag": "assets/images/flags/TH.png",
+      "gdp_usd_bn": 580,
+      "growth_pct": 3.5,
+      "trade_balance_usd_bn": -5
+    },
+    {
+      "country": "Viet Nam",
+      "code": "VN",
+      "flag": "assets/images/flags/VN.png",
+      "gdp_usd_bn": 420,
+      "growth_pct": 5.6,
+      "trade_balance_usd_bn": 8
+    }
+  ]
+}
